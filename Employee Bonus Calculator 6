@@ -1,0 +1,14 @@
+import sys, re
+
+s, e = map(int, re.findall(r"\d+", sys.stdin.read())[:2])
+
+if e >= 10:
+    p = 10 * 2
+elif e >= 5:
+    p = 10
+elif e >= 2:
+    p = 5
+else:
+    p = 0
+
+print(s + s * p // 100)
