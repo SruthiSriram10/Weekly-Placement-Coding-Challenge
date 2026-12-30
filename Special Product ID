@@ -1,0 +1,14 @@
+N = input().strip()
+
+digit_sum = 0
+digit_product = 1
+
+for digit in N:
+    d = int(digit)
+    digit_sum += d
+    digit_product *= d
+
+if digit_sum == digit_product:
+    print("SPECIAL")
+else:
+    print("NORMAL")
