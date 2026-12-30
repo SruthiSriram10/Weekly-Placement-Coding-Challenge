@@ -1,0 +1,9 @@
+N = int(input())
+
+rows = 0
+
+while N >= rows + 1:
+    rows += 1
+    N -= rows
+
+print(rows, N)
