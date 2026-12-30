@@ -1,0 +1,14 @@
+N = int(input())
+
+bill = 0
+
+if N <= 100:
+    bill = N * 2
+elif N <= 200:
+    bill = (100 * 2) + (N - 100) * 3
+elif N <= 500:
+    bill = (100 * 2) + (100 * 3) + (N - 200) * 5
+else:
+    bill = (100 * 2) + (100 * 3) + (300 * 5) + (N - 500) * 7
+
+print(bill)
